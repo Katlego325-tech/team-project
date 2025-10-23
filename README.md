@@ -1,0 +1,19 @@
+                                                                                                         issac Asimovs someday
+
+Isaac Asimov’s Someday presents a future where machines have deeply influenced—and arguably diminished—human creativity.In this world, traditional literacy has been replaced by programming and automation. Children like Niccolo and Paul are taught binary code and electronics, but they are unfamiliar with reading and writing, which they refer to as “squiggles” 1. The Bard, a storytelling machine, symbolizes this shift. It generates fairy tales using pre-programmed templates and vocabulary, lacking originality or emotional depth. Niccolo’s emotional attachment to the Bard contrasts with Paul’s pragmatic view, highlighting a tension between nostalgia for human storytelling and the mechanized present.
+
+The Bard’s stories are formulaic, always ending with the “good guy” winning. Paul even quotes his father saying, “without censorship there’d be no telling what the younger generation would come to” 1, suggesting that machines not only influence creativity but also enforce conformity. When the boys attempt to upgrade the Bard by feeding it a book on computers, the machine merely integrates the new vocabulary into its existing narrative structure, failing to produce anything truly novel. This illustrates how machines, while capable of mimicking creativity, often lack the capacity for genuine innovation or emotional resonance.
+
+
+he world of Someday mirrors today’s increasing reliance on AI in creative domains. Modern AI tools can generate music, art, stories, and even code, much like the Bard. For example, AI models like ChatGPT or image generators like DALL·E can produce content based on learned patterns, but they often lack the depth and unpredictability of human creativity. Just as the Bard recycles archetypes and plot structures, today’s AI tends to remix existing data rather than invent entirely new concepts. Moreover, the boys’ fascination with “squiggles” as a secret form of communication parallels a growing interest in reclaiming human-centric creative practices. In an age where AI can write essays or compose symphonies, there’s a renewed appreciation for the authenticity and imperfection of human-made art. The boys’ decision to learn writing as a way to form a club and share secret messages suggests a desire to reconnect with something uniquely human—an impulse that persists today as artists and educators debate the role of AI in creative expression.
+
+
+Someday suggests that machines can erode essential human skills when over-relied upon. The boys’ ignorance of reading and writing is a direct consequence of a society that has outsourced intellectual labor to machines. Their surprise at the idea that people once worked in factories or farms without computers underscores how deeply technology has reshaped human identity and capability and this resonates today. As AI becomes more integrated into education, journalism, and design, there’s concern that people may lose foundational skills like critical thinking, handwriting, or even basic arithmetic. While machines can enhance productivity, they can also foster dependency. In Someday, the Bard’s final story—about a neglected robot realizing its potential power—serves as a chilling metaphor for what happens when machines not only replace human creativity but begin to shape societal narratives themselves.
+
+
+Examples may be like Niccolo’s emotional connection to the Bard because i think that despite its outdated nature, Niccolo listens attentively suggesting that even mechanized storytelling can evoke human emotion—though it’s a pale substitute for genuine human interaction.
+
+In conclusion about humans limiting machine invilvement in a creative work or embrace it fuylly i think they should embrace it full because it is faster and saves more time .
+ 
+ 
+
